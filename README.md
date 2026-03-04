@@ -1,16 +1,70 @@
-# React + Vite
+# MS Developer Network
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The official website for the Microsoft Club Web Development Team. A highly interactive, dark-themed, premium portfolio and network hub built with React and Tailwind CSS.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Premium UI/UX:** Dark-mode first design with smooth, scroll-triggered animations (using a custom `useScrollReveal` hook).
+- **Interactive Hero Section:** A customized particle background effect (`ParticleField`) and a dynamic typo-animation.
+- **Tech Stack Marquee:** Auto-scrolling, infinite-looping display of team technologies.
+- **Project Showcase:** Interactive project cards with expandable details and image previews via modals.
+- **Team Directory:** Filterable team member display with roles (Design, AI/ML, DevOps, Web Dev) and dedicated profile modals.
+- **Achievements Carousel:** A smooth sliding carousel highlighting major milestones and awards.
+- **Timeline:** A vertical timeline showcasing upcoming and past events.
+- **Responsive Design:** Fully responsive layout optimized for all screen sizes.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework:** [React](https://reactjs.org/) (bootstrapped with [Vite](https://vitejs.dev/))
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Icons:** [Phosphor Icons](https://phosphoricons.com/)
+- **Animations:** CSS transitions, custom Hooks (`IntersectionObserver`), and Keyframe animations.
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js (v18 or higher recommended)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/satszzz/MS-dev-network.git
+   ```
+
+2. Navigate to the project directory:
+   ```bash
+   cd "MS Developers Network"
+   ```
+
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+### Running the Development Server
+
+Start the local development server:
+
+```bash
+npm run dev
+```
+
+Open your browser and visit `http://localhost:5173/` to view the application.
+
+## Project Structure
+
+- `src/components/`: Reusable React components (Hero, About, Projects, Team, NavBar, Footer, Modals, etc.)
+- `src/data/`: Static data files (`projects.js`, `teamMembers.js`)
+- `src/hooks/`: Custom React hooks (`useScrollReveal.js`)
+- `src/index.css`: Global CSS and Tailwind directives
+
+## Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
